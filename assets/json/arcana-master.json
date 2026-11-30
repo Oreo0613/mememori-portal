@@ -2023,5 +2023,25 @@
                 "value": 1.5
             }
         ]
+    },
+    {
+        "id": "104",
+        "name": "アクルックスの幸福",
+        "charId1": "未定",
+        "charId2": "",
+        "charId3": "",
+        "charId4": "",
+        "effectsList": [
+            {
+                "status": "弱体効果耐性",
+                "type": "percent",
+                "value": 1.5
+            },
+            {
+                "status": "防御力",
+                "type": "percent",
+                "value": 1
+            }
+        ]
     }
 ]
