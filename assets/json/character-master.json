@@ -2,7 +2,7 @@
     {
         "id": "139",
         "tags": "",
-        "isFinished": "FALSE",
+        "isFinished": "TRUE",
         "status": {
             "str": "609440",
             "dex": "594929",
@@ -86,10 +86,10 @@
         "rarity": "限定",
         "releaseDate": "2026-11-30",
         "iconUrl": "assets/images/chara-icon/139.webp",
-        "coverUrl": "",
+        "coverUrl": "https://placehold.co",
         "gachaType": "運命",
         "gachaEndDate": "2026-12-25",
-        "updatedAt": "2026/11/30 16:53:43"
+        "updatedAt": "2026/12/3 9:50:10"
     },
     {
         "id": "138",
@@ -1479,7 +1479,7 @@
         "rarity": "限定",
         "releaseDate": "2026-03-31",
         "iconUrl": "assets/images/chara-icon/123.webp",
-        "updatedAt": "2026/11/10 10:38:12",
+        "updatedAt": "2026/12/3 9:54:53",
         "status": {
             "str": "593116",
             "dex": "564532",
@@ -1561,7 +1561,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "運命",
-        "gachaEndDate": "2026-04-15"
+        "gachaEndDate": "2026-11-30"
     },
     {
         "id": "122",
@@ -2767,7 +2767,7 @@
         "rarity": "限定",
         "releaseDate": "2025-08-28",
         "iconUrl": "assets/images/chara-icon/109.webp",
-        "updatedAt": "2026/11/30 14:57:27",
+        "updatedAt": "2026/12/3 9:50:39",
         "status": {
             "str": "661290",
             "dex": "504489",
@@ -3411,7 +3411,7 @@
         "rarity": "限定",
         "releaseDate": "2025-05-14",
         "iconUrl": "assets/images/chara-icon/102.webp",
-        "updatedAt": "2026/11/10 10:49:14",
+        "updatedAt": "2026/12/3 9:53:02",
         "status": {
             "str": "700789",
             "dex": "605890",
@@ -3493,7 +3493,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-07-07"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "101",
@@ -3687,7 +3687,7 @@
         "rarity": "限定",
         "releaseDate": "2025-03-31",
         "iconUrl": "assets/images/chara-icon/99.webp",
-        "updatedAt": "2026/11/10 10:39:52",
+        "updatedAt": "2026/12/3 9:53:40",
         "status": {
             "str": "586055",
             "dex": "720212",
@@ -3769,7 +3769,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-06-15"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "98",
@@ -4331,7 +4331,7 @@
         "rarity": "季節限定",
         "releaseDate": "2024-12-13",
         "iconUrl": "assets/images/chara-icon/92.webp",
-        "updatedAt": "2026/11/10 10:45:07",
+        "updatedAt": "2026/12/3 9:51:28",
         "status": {
             "str": "628420",
             "dex": "713151",
@@ -4412,8 +4412,8 @@
             }
         ],
         "coverUrl": "https://placehold.co",
-        "gachaType": "運命",
-        "gachaEndDate": "2025-12-18"
+        "gachaType": "星の導き",
+        "gachaEndDate": "2026-12-14"
     },
     {
         "id": "91",
@@ -4423,7 +4423,7 @@
         "rarity": "季節限定",
         "releaseDate": "2024-11-29",
         "iconUrl": "assets/images/chara-icon/91.webp",
-        "updatedAt": "2026/11/10 10:50:06",
+        "updatedAt": "2026/12/3 9:51:10",
         "status": {
             "str": "686952",
             "dex": "594886",
@@ -4504,8 +4504,8 @@
             }
         ],
         "coverUrl": "https://placehold.co",
-        "gachaType": "運命",
-        "gachaEndDate": "2025-12-18"
+        "gachaType": "星の導き",
+        "gachaEndDate": "2026-12-14"
     },
     {
         "id": "90",
@@ -4699,7 +4699,7 @@
         "rarity": "限定",
         "releaseDate": "2024-10-18",
         "iconUrl": "assets/images/chara-icon/88.webp",
-        "updatedAt": "2026/11/10 10:35:36",
+        "updatedAt": "2026/12/3 9:52:05",
         "status": {
             "str": "731628",
             "dex": "596667",
@@ -4781,7 +4781,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-08-06"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "87",
@@ -4883,7 +4883,7 @@
         "rarity": "限定",
         "releaseDate": "2024-09-12",
         "iconUrl": "assets/images/chara-icon/86.webp",
-        "updatedAt": "2026/11/10 10:54:15",
+        "updatedAt": "2026/12/3 9:52:30",
         "status": {
             "str": "608499",
             "dex": "711055",
@@ -4965,7 +4965,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-08-06"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "85",
@@ -5067,7 +5067,7 @@
         "rarity": "限定",
         "releaseDate": "2024-08-16",
         "iconUrl": "assets/images/chara-icon/84.webp",
-        "updatedAt": "2026/11/10 10:46:06",
+        "updatedAt": "2026/12/3 9:53:29",
         "status": {
             "str": "562836",
             "dex": "562836",
@@ -5149,7 +5149,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-05-28"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "83",
@@ -5343,7 +5343,7 @@
         "rarity": "限定",
         "releaseDate": "2024-06-28",
         "iconUrl": "assets/images/chara-icon/81.webp",
-        "updatedAt": "2026/11/10 10:30:34",
+        "updatedAt": "2026/12/3 9:52:20",
         "status": {
             "str": "589647",
             "dex": "548025",
@@ -5425,7 +5425,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2026-05-28"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "80",
@@ -6631,7 +6631,7 @@
         "rarity": "季節限定",
         "releaseDate": "2023-12-13",
         "iconUrl": "assets/images/chara-icon/67.webp",
-        "updatedAt": "2026/11/10 10:56:04",
+        "updatedAt": "2026/12/3 9:52:46",
         "status": {
             "str": "626555",
             "dex": "556156",
@@ -6713,7 +6713,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2025-12-11"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "66",
@@ -6723,7 +6723,7 @@
         "rarity": "季節限定",
         "releaseDate": "2023-11-30",
         "iconUrl": "assets/images/chara-icon/66.webp",
-        "updatedAt": "2026/11/10 10:45:21",
+        "updatedAt": "2026/12/3 9:53:53",
         "status": {
             "str": "605735",
             "dex": "713902",
@@ -6805,7 +6805,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "星の導き",
-        "gachaEndDate": "2025-12-11"
+        "gachaEndDate": "2026-12-21"
     },
     {
         "id": "65",
