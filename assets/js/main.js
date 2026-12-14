@@ -1656,6 +1656,7 @@ function injectAndInitCharacterPicker() {
                     <button type="button" class="c-world-modal__filter-btn js-attr-filter" data-attr="黄"><img class="c-world-modal__filter-img" src="assets/images/filter-icon/icon-attr-yellow.png" alt="黄"></button>
                     <button type="button" class="c-world-modal__filter-btn js-attr-filter" data-attr="天"><img class="c-world-modal__filter-img" src="assets/images/filter-icon/icon-attr-holy.png" alt="天"></button>
                     <button type="button" class="c-world-modal__filter-btn js-attr-filter" data-attr="冥"><img class="c-world-modal__filter-img" src="assets/images/filter-icon/icon-attr-dark.png" alt="冥"></button>
+                    <button type="button" class="c-world-modal__filter-btn js-attr-filter" data-attr="灯"><img class="c-world-modal__filter-img" src="assets/images/filter-icon/icon-attr-light.png" alt="灯"></button>
                 </div>
                 
                 <!-- 👥 キャラクターアイコンが並ぶグリッド領域 -->
