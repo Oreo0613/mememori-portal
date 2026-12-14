@@ -1,5 +1,189 @@
 [
     {
+        "id": "141",
+        "tags": "",
+        "isFinished": "TRUE",
+        "status": {
+            "str": "593116",
+            "dex": "684907",
+            "mag": "593116",
+            "sta": "501324",
+            "speed": "3038",
+            "defInitial": "10",
+            "penCustom": "0"
+        },
+        "weapon": {
+            "name": "お洗濯日和",
+            "astaroth": {
+                "stat": "529560",
+                "passive1": "攻撃力(%)+15%",
+                "passive2": "クリティカル(%)+8%",
+                "passive3": "弱体効果耐性(%)+8%"
+            },
+            "michael": {
+                "stat": "794343",
+                "passive1": "攻撃力(%)+16%",
+                "passive2": "クリティカル(%)+9%",
+                "passive3": "弱体効果耐性(%)+9%"
+            },
+            "metatron": {
+                "stat": "953210",
+                "passive1": "攻撃力(%)+18%",
+                "passive2": "クリティカル(%)+10%",
+                "passive3": "弱体効果耐性(%)+10%"
+            }
+        },
+        "skills": [
+            {
+                "type": "A1",
+                "name": "お掃除です！",
+                "ct": 4,
+                "nomalText": "ランダムな敵3体に攻撃力×460%（ギルドバトル・グランドバトルでは920%）の物理攻撃を行う。",
+                "astarothText": "ランダムな敵5体に攻撃力×460%（ギルドバトル・グランドバトルでは920%）の物理攻撃を行う。",
+                "michaelText": "",
+                "metatronText": "ランダムな敵5体に攻撃力×490%（ギルドバトル・グランドバトルでは980%）の物理攻撃を行う。"
+            },
+            {
+                "type": "A2",
+                "name": "侍女の務め",
+                "ct": 4,
+                "nomalText": "ランダムな敵に6回攻撃力×410%（ギルドバトル・グランドバトルでは820%）の物理攻撃を行う。\nその後HP割合が低い味方3体のHPを自身の攻撃力×50％回復する。",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            },
+            {
+                "type": "P1",
+                "name": "働く妖精",
+                "ct": null,
+                "nomalText": "バトル開始時、2ターンの間自身のスピードが20%増加し（解除不可）、自身の命中率が50%増加する（解除不可）。",
+                "astarothText": "",
+                "michaelText": "バトル開始時、2ターンの間自身（ギルバト・グラバトでは自身と自身に隣接する味方2体）のスピードが20%増加し（解除不可）、自身の命中率が50%増加する（解除不可）。\n",
+                "metatronText": ""
+            },
+            {
+                "type": "P2",
+                "name": "侍女の心得",
+                "ct": null,
+                "nomalText": "バトル開始時、味方編成のないの属性が4種類以上の場合、自身の最大HPが40%増加し（解除不可）、自身の攻撃力が50%増加する（解除不可）。\n",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            },
+            {
+                "type": "WP",
+                "name": "",
+                "ct": null,
+                "nomalText": "",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            }
+        ],
+        "name": "モニカ [働く妖精]",
+        "attr": "藍",
+        "type": "スナイパー",
+        "rarity": "季節限定",
+        "releaseDate": "2026-12-14",
+        "iconUrl": "assets/images/chara-icon/141.webp",
+        "coverUrl": "https://placehold.co",
+        "gachaType": "運命",
+        "gachaEndDate": "2027-01-28",
+        "updatedAt": "2026/12/14 18:11:28"
+    },
+    {
+        "id": "140",
+        "tags": "",
+        "isFinished": "TRUE",
+        "status": {
+            "str": "589564",
+            "dex": "731628",
+            "mag": "582461",
+            "sta": "468810",
+            "speed": "3087",
+            "defInitial": "5",
+            "penCustom": "0"
+        },
+        "weapon": {
+            "name": "冬暁のインジェミスコ",
+            "astaroth": {
+                "stat": "529560",
+                "passive1": "攻撃力(%)+15%",
+                "passive2": "命中(%)+8%",
+                "passive3": "クリティカル耐性(%)+8%"
+            },
+            "michael": {
+                "stat": "794343",
+                "passive1": "攻撃力(%)+16%",
+                "passive2": "命中(%)+9%",
+                "passive3": "クリティカル耐性(%)+9%"
+            },
+            "metatron": {
+                "stat": "953210",
+                "passive1": "攻撃力(%)+18%",
+                "passive2": "命中(%)+10%",
+                "passive3": "クリティカル耐性(%)+10%"
+            }
+        },
+        "skills": [
+            {
+                "type": "A1",
+                "name": "灰雪を纏う乙鳥",
+                "ct": 4,
+                "nomalText": "自身のHPを自身の攻撃力×15％回復する。\nその後攻撃力が最も低い敵に４回攻撃力×310%の物理攻撃を行う。\nこのスキルを7ターン目以降に発動した場合、HP回復する効果は発動せず、物理攻撃のダメ―ジが2倍になる。\n最後の物理攻撃の後、2ターンの間自身のクリティカル耐性率が20%増加する（解除不可）。",
+                "astarothText": "自身のHPを自身の攻撃力×15％回復する。\nその後攻撃力が最も低い敵に４回攻撃力×310%の物理攻撃を行う。\nこのスキルを7ターン目以降に発動した場合、HP回復する効果は発動せず、物理攻撃のダメ―ジが2倍になる。\n最後の物理攻撃の後、2ターンの間自身のクリティカル耐性率が30%増加する（解除不可）。",
+                "michaelText": "自身のHPを自身の攻撃力×15％回復する。\nその後攻撃力が最も低い敵に４回攻撃力×310%の物理攻撃を行う。\nこのスキルを7ターン目以降に発動した場合、HP回復する効果は発動せず、物理攻撃のダメ―ジが2倍になる。\n最後の物理攻撃の後、2ターンの間味方全体のクリティカル耐性率が30%増加する（解除不可）。",
+                "metatronText": "自身のHPを自身の攻撃力×15％回復する。\nその後攻撃力が最も低い敵に４回攻撃力×340%の物理攻撃を行う。\nこのスキルを7ターン目以降に発動した場合、HP回復する効果は発動せず、物理攻撃のダメ―ジが2倍になる。\n最後の物理攻撃の後、2ターンの間味方全体のクリティカル耐性率が30%増加する（解除不可）。"
+            },
+            {
+                "type": "A2",
+                "name": "深紅の露霜",
+                "ct": 4,
+                "nomalText": "自身のHPを自身の攻撃力×15％回復する。\nその後攻撃力がと最も低い敵に6回攻撃力×380%（対象の物理攻撃が自身よりも低い場合は攻撃力×570%）の物理攻撃を行う。\nこのスキルを7ターン目以降に発動した場合、HP回復する効果は発動せず、物理攻撃のダメ―ジが2倍になる。\n最後の物理攻撃の後、自身のHP割合が50%以上の場合、自身のスキルクールタイムカウントが1減少する。",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            },
+            {
+                "type": "P1",
+                "name": "冬に巡りし願い",
+                "ct": null,
+                "nomalText": "自身がアクティブスキルで回復を受けた時、自身の防御力を75%、自身以外の味方全体の防御力を50%増加させる（解除不可）。\nターン終了時、このスキルで付与した『防御力増加』は解除される。\nバトル開始時、自身に2ターンの間『沈黙無効』を付与する（解除不可）。",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            },
+            {
+                "type": "P2",
+                "name": "冬暁に留まる渡り鳥",
+                "ct": null,
+                "nomalText": "バトル開始時、自身の最大HPが75%増加し（解除不可）、自身の被ダメージが60%減少する（解除不可）。\n7ターン目のターン開始時、自身の攻撃力が75%増加する（解除不可）。",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            },
+            {
+                "type": "WP",
+                "name": "",
+                "ct": null,
+                "nomalText": "",
+                "astarothText": "",
+                "michaelText": "",
+                "metatronText": ""
+            }
+        ],
+        "name": "ルスティカ [冬暁の渡り鳥]",
+        "attr": "翠",
+        "type": "スナイパー",
+        "rarity": "季節限定",
+        "releaseDate": "2026-12-14",
+        "iconUrl": "assets/images/chara-icon/140.webp",
+        "coverUrl": "https://placehold.co",
+        "gachaType": "運命",
+        "gachaEndDate": "2027-01-06",
+        "updatedAt": "2026/12/14 18:11:24"
+    },
+    {
         "id": "139",
         "tags": "",
         "isFinished": "TRUE",
@@ -2123,7 +2307,7 @@
         "rarity": "季節限定",
         "releaseDate": "2025-12-11",
         "iconUrl": "assets/images/chara-icon/116.webp",
-        "updatedAt": "2026/11/10 10:45:14",
+        "updatedAt": "2026/12/8 14:56:20",
         "status": {
             "str": "628005",
             "dex": "551249",
@@ -2205,7 +2389,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "運命",
-        "gachaEndDate": "2026-01-06"
+        "gachaEndDate": "2026-12-25"
     },
     {
         "id": "115",
@@ -2215,7 +2399,7 @@
         "rarity": "季節限定",
         "releaseDate": "2025-11-27",
         "iconUrl": "assets/images/chara-icon/115.webp",
-        "updatedAt": "2026/11/10 10:53:38",
+        "updatedAt": "2026/12/8 14:56:03",
         "status": {
             "str": "610258",
             "dex": "548546",
@@ -2297,7 +2481,7 @@
         ],
         "coverUrl": "https://placehold.co",
         "gachaType": "運命",
-        "gachaEndDate": "2025-12-25"
+        "gachaEndDate": "2026-12-25"
     },
     {
         "id": "114",
