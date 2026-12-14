@@ -36,6 +36,7 @@ var ATTR_IMAGES = [
   { name: "黄", url: "assets/images/filter-icon/icon-attr-yellow.png" },
   { name: "天", url: "assets/images/filter-icon/icon-attr-holy.png" },
   { name: "冥", url: "assets/images/filter-icon/icon-attr-dark.png" },
+  { name: "灯", url: "assets/images/filter-icon/icon-attr-light.png" },
 ];
 var TYPE_IMAGES = [
   {
