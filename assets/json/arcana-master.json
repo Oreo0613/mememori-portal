@@ -2043,5 +2043,25 @@
                 "value": 1
             }
         ]
+    },
+    {
+        "id": "105",
+        "name": "ポルックスの新星",
+        "charId1": "34",
+        "charId2": "未定",
+        "charId3": "",
+        "charId4": "",
+        "effectsList": [
+            {
+                "status": "防御力",
+                "type": "percent",
+                "value": 1
+            },
+            {
+                "status": "クリティカル",
+                "type": "charLv",
+                "value": 70
+            }
+        ]
     }
 ]
